@@ -1,0 +1,7 @@
+FROM mysql:8.4
+
+ENV MYSQL_DATABASE=appdb \
+    MYSQL_USER=appuser
+
+
+
